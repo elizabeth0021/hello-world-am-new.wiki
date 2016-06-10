@@ -1,0 +1,1 @@
+i would like to draft and retype a proffesional cover letter which i will use to support my personal cv.and i would like to keep this in an perosnal file for myself with coded number initals.
